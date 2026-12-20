@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hey all, I'm BlazeRaven81 🚀
 
-<!--
-**BlazeRaven81/BlazeRaven81** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst. Building cool things on the internet.
 
-Here are some ideas to get you started:
+> AI engineer | Rust & Linux. Always learning something new. Never far from dogs. 🙌 📝
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About me
+
+- 💬 Ask me about CSS
+- 🎯 Interested in Python and performance
+- 🔭 Currently building a game prototype
+
+### Things I build with
+
+- `TypeScript & Node.js`
+- `C`
+- `C#`
+- `Java`
+- `SQL & PostgreSQL`
+- `Ruby`
+- `Java & Kotlin`
+
+### Languages
+
+- Speaks French
+
+### Off-screen
+
+- Big on traveling
+- Usually outside when the weather cooperates
